@@ -14,3 +14,6 @@ ZipArchives = "49080126-0e18-4c2a-b176-c102e4b3760c"
 DataStructures = "864edb3b-99cc-5e75-8d2d-829cb0a9cfe8"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
 Statistics = "10745b16-79ce-11e8-11f9-7d13ad32a3b2"
+
+["0.4.7-0"]
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"

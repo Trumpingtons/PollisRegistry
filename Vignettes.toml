@@ -181,7 +181,7 @@ repository = "https://github.com/Trumpingtons/PollisExcel.jl"
 source = "PollisExcel.tex"
 title = "PollisExcel: Julia functions in Excel formulas"
 topic = "Pollis in Excel"
-version = "0.1.0"
+version = "0.1.1"
 
 [PropensityMatching]
 article = "https://doi.org/10.1080/01621459.1999.10473858"

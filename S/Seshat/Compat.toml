@@ -18,7 +18,6 @@ Optimisers = "0.4.12-0.4"
 PrecompileTools = "1"
 Random = "1"
 SHA = ["0.7", "1"]
-Scratch = "1"
 SpecialFunctions = "2"
 TOML = "1"
 UUIDs = "1"
@@ -26,6 +25,9 @@ julia = "1.10.0-1"
 
 ["0-0.1.46"]
 Base64 = "1"
+
+["0-0.1.48"]
+Scratch = "1"
 
 ["0.1.33-0"]
 Printf = "1"
@@ -35,3 +37,6 @@ Serialization = "1"
 
 ["0.1.46-0"]
 MKL = "0.9"
+
+["0.1.49-0"]
+Pkg = "1"

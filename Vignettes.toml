@@ -237,7 +237,7 @@ repository = "https://github.com/Trumpingtons/RiemannianNetworks.jl"
 source = "RiemannianNetworks.tex"
 title = "RiemannianNetworks: neural networks on Riemannian manifolds in Julia"
 topic = "Neural Network Architectures"
-version = "0.1.0"
+version = "0.1.1"
 
 [Seshat]
 article = ""

@@ -197,6 +197,20 @@ title = "PollisSpreadsheets: Julia in Excel and Calc formulas, and Google Sheets
 topic = "Pollis in Excel"
 version = "0.1.2"
 
+[PollisTeX]
+article = ""
+author = "Antonio Saragga Seabra"
+citation = ""
+description = "LaTeX documents typeset from Julia with Tectonic, a self-contained TeX engine downloaded the first time it is needed, and document styles chosen by name in \\documentclass[style=NAME]{pollis}: Pollis, the look of the Pollis vignettes, and Tufte, the layout of Edward Tufte's books with a wide margin for sidenotes, captions and small figures; every style knows the same commands, and a gallery shows the same document in each"
+license = "MIT"
+method = "LaTeX documents from Julia, in styles to choose from"
+package = "PollisTeX"
+repository = "https://github.com/Trumpingtons/PollisTeX.jl"
+source = "PollisTeX.tex"
+title = "PollisTeX: LaTeX documents from Julia, in styles to choose from"
+topic = "Typesetting"
+version = "0.4.0"
+
 [PropensityMatching]
 article = "https://doi.org/10.1080/01621459.1999.10473858"
 author = "Antonio Saragga Seabra"

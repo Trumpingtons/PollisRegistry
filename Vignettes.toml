@@ -305,7 +305,7 @@ method = "A machine-learning framework built from nothing"
 package = "Spinther"
 repository = "https://github.com/Trumpingtons/Spinther.jl"
 source = "Spinther.tex"
-title = "Spinther: a machine-learning framework built from nothing in Julia"
+title = "Spinther: a machine-learning framework built in Julia"
 topic = "Machine Learning Systems"
 version = "0.2.2"
 

@@ -13,7 +13,7 @@ repository = "https://github.com/Trumpingtons/ArcFS.jl"
 source = "ArcFS.tex"
 title = "arc-fs: adaptive resampling with pruned trees"
 topic = "Boosting"
-version = "0.2.0"
+version = "0.2.1"
 
 [ArchaeologicalDetection]
 article = ""
@@ -281,20 +281,6 @@ title = "Seshat: reading historical manuscripts and printed books in Julia"
 topic = "Automated Text Recognition"
 version = "0.1.84"
 
-[Spinther]
-article = ""
-author = "Antonio Saragga Seabra"
-citation = ""
-description = "A machine-learning framework built from nothing in Julia, as a course of twenty modules, a Julia port of TinyTorch: tensors, activations, layers, losses, a data loader, automatic differentiation, optimisers and training; convolutions, tokenisation, embeddings, attention and a small GPT; then profiling, quantisation, compression, acceleration, a key-value cache, benchmarking with confidence intervals and McNemar's test, and a capstone that ranks models by speed, size and accuracy; with a timeline that sets each module beside the work in which its idea first appeared, from Cauchy's gradient descent of 1847 to the key-value caches of 2023"
-license = "MIT"
-method = "A machine-learning framework built from nothing"
-package = "Spinther"
-repository = "https://github.com/Trumpingtons/Spinther.jl"
-source = "Spinther.tex"
-title = "Spinther: a machine-learning framework built from nothing in Julia"
-topic = "Machine Learning Systems"
-version = "0.2.2"
-
 [SmartRegions]
 article = ""
 author = "Antonio Saragga Seabra"
@@ -308,6 +294,20 @@ source = "SmartRegions.tex"
 title = "SmartRegions: open data of places in Julia"
 topic = "Smart Regions"
 version = "0.3.0"
+
+[Spinther]
+article = ""
+author = "Antonio Saragga Seabra"
+citation = ""
+description = "A machine-learning framework built from nothing in Julia, as a course of twenty modules, a Julia port of TinyTorch: tensors, activations, layers, losses, a data loader, automatic differentiation, optimisers and training; convolutions, tokenisation, embeddings, attention and a small GPT; then profiling, quantisation, compression, acceleration, a key-value cache, benchmarking with confidence intervals and McNemar's test, and a capstone that ranks models by speed, size and accuracy; with a timeline that sets each module beside the work in which its idea first appeared, from Cauchy's gradient descent of 1847 to the key-value caches of 2023"
+license = "MIT"
+method = "A machine-learning framework built from nothing"
+package = "Spinther"
+repository = "https://github.com/Trumpingtons/Spinther.jl"
+source = "Spinther.tex"
+title = "Spinther: a machine-learning framework built from nothing in Julia"
+topic = "Machine Learning Systems"
+version = "0.2.2"
 
 [StochasticVolatility]
 article = ""

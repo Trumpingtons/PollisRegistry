@@ -237,7 +237,7 @@ repository = "https://github.com/Trumpingtons/PropensityMatching.jl"
 source = "PropensityMatching.tex"
 title = "Propensity score matching: Dehejia and Wahba, and its replications"
 topic = "K-Nearest Neighbours"
-version = "0.2.1"
+version = "0.2.2"
 
 [RangeVol]
 article = ""

@@ -223,7 +223,7 @@ repository = "https://github.com/Trumpingtons/PollisTeX.jl"
 source = "PollisTeX.tex"
 title = "PollisTeX: LaTeX documents from Julia, in styles to choose from"
 topic = "Typesetting"
-version = "0.4.5"
+version = "0.4.6"
 
 [PropensityMatching]
 article = "https://doi.org/10.1080/01621459.1999.10473858"

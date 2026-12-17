@@ -69,7 +69,7 @@ repository = "https://github.com/Trumpingtons/ErrorComponents.jl"
 source = "ErrorComponents.tex"
 title = "WALHUS, AMEMIYA, Swamy-Arora and nested error components"
 topic = "Panel Econometrics"
-version = "0.2.0"
+version = "0.2.1"
 
 [EventStudies]
 article = ""

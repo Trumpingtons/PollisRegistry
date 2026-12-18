@@ -43,3 +43,9 @@ Pkg = "1"
 
 ["0.1.57-0"]
 Mmap = "1"
+
+["0.1.87-0"]
+Adapt = "4"
+BFloat16s = "0.5-0.6"
+KernelAbstractions = "0.9.34-0.10"
+MLDataDevices = "1.17.0-1"

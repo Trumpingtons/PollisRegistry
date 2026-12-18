@@ -1,3 +1,11 @@
 [0]
 Mooncake = "0.5"
 Tesseract_jll = "5"
+
+["0.1.87-0"]
+AMDGPU = "2.11.0-2"
+CUDA = "6.4.0-6"
+Metal = "1.11.0-1"
+OpenCL = ["0.10", "1"]
+Reactant = "0.2.306-0.2"
+oneAPI = "2.9.0-2"

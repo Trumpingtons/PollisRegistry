@@ -42,3 +42,9 @@ Pkg = "44cfe95a-1eb2-52ea-b672-e2afdf69b78f"
 
 ["0.1.57-0"]
 Mmap = "a63ad114-7e13-5084-954f-fe012c677804"
+
+["0.1.87-0"]
+Adapt = "79e6a3ab-5dfb-504d-930d-738a2a938a0e"
+BFloat16s = "ab4f0b2a-ad5b-11e8-123f-65d77653426b"
+KernelAbstractions = "63c18a36-062a-441e-b654-da1e3ab1ce7c"
+MLDataDevices = "7e8f7934-dd98-4c1a-8fe8-92b47a384d40"

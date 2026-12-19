@@ -14,3 +14,6 @@ Tar = "a4e569a6-e804-4fa4-b0f3-eef7a1d5b13e"
 
 ["0.1.1-0"]
 MIDI = "f57c4921-e30c-5f49-b073-3f2f2ada663e"
+
+["0.1.2-0"]
+XML2_jll = "02c8fc9c-b97f-50b9-bbe4-9be30ff0a78a"

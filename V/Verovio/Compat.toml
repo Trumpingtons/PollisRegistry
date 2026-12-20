@@ -1,0 +1,7 @@
+[0]
+Artifacts = "1"
+Base64 = "1"
+CompilerSupportLibraries_jll = "1"
+JSON = ["0.21", "1"]
+Libdl = "1"
+julia = "1.10.0-1"
